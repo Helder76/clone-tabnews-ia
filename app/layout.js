@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Adivinha quem é?",
+  title: "TabNews — Em construção",
 };
 
 export default function RootLayout({ children }) {
