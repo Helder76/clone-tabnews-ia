@@ -15,6 +15,9 @@ Clone do [TabNews](https://tabnews.com.br) desenvolvido para o [curso.dev](https
 - `npm run dev`: servidor de desenvolvimento
 - `npm run build`: build de produção
 - `npm run start`: roda o build de produção
+- `npm run lint`: verifica o código com o ESLint
+- `npm run format`: formata os arquivos com o Prettier
+- `npm run format:check`: verifica se os arquivos estão formatados com o Prettier
 
 ## Convenções
 
