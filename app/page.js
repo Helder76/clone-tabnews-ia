@@ -38,9 +38,6 @@ async function TotalDeConteudos() {
 }
 
 export default function Home() {
-  // Quebra proposital para ver o CI falhar. NÃO FAZER MERGE.
-  throw new Error("Home quebrada de propósito");
-
   return (
     <main>
       <Confete />
