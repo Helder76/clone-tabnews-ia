@@ -27,3 +27,9 @@ describe("GET /api/v1/status", () => {
     );
   });
 });
+
+describe("GET /api/v1/status (teste sem expect, de propósito)", () => {
+  test("só faz a requisição e não confere nada", async () => {
+    await fetch(`${urlBase}/api/v1/status`);
+  });
+});
