@@ -16,7 +16,7 @@ export async function GET() {
     updated_at: updatedAt,
     dependencies: {
       database: {
-        version: "16.0", // ERRADO DE PROPÓSITO: deveria ser resultadoVersao.rows[0].server_version
+        version: resultadoVersao.rows[0].server_version,
         max_connections: Number(resultadoMaxConexoes.rows[0].max_connections),
         opened_connections: resultadoConexoesAbertas.rows[0].total,
       },
