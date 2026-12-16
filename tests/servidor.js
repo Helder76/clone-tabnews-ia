@@ -1,4 +1,5 @@
 // Sobe o build de produção (`next start`) antes dos testes e o desliga no fim.
+// O banco precisa estar no ar: o script `npm test` roda `services:up` antes.
 // O build em si é feito pelo script `npm test`, antes do Vitest rodar.
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -39,6 +40,10 @@ async function aguardarServidor(url, processo) {
 }
 
 export default async function iniciarServidor({ provide }) {
+  // `next start` roda em modo produção e não lê o .env.development sozinho.
+  // Carregamos aqui para o servidor (que herda o process.env) achar o banco.
+  process.loadEnvFile(".env.development");
+
   const porta = await encontrarPortaLivre();
   const urlBase = `http://localhost:${porta}`;
 
