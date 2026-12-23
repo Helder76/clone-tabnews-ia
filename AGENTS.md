@@ -27,6 +27,12 @@ Clone do [TabNews](https://tabnews.com.br) desenvolvido para o [curso.dev](https
 
 - Idioma do conteúdo e das mensagens de commit: português (pt-BR).
 
+## Fluxo de trabalho (GitHub Flow)
+
+- Nunca faça commit direto na `main`: todo trabalho acontece em uma branch e entra na `main` por pull request.
+- Antes de criar a branch, atualize a `main` local (`git switch main && git pull`) e crie a branch a partir dela.
+- Depois do merge do PR, apague a branch remota e a local, e volte para a `main` atualizada.
+
 ## Testes
 
 - Toda rota (página ou API) precisa de um teste E2E em `tests/`, espelhando o caminho da rota (ex.: `/api/v1/status` → `tests/api/v1/status.test.js`).
