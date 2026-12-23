@@ -8,6 +8,8 @@ const API_CONTEUDOS =
 
 const TEMPO_LIMITE_MS = 3000;
 
+const variavelNaoUsada = "erro proposital";
+
 async function buscarTotalDeConteudos() {
   try {
     const resposta = await fetch(API_CONTEUDOS, {

@@ -1,4 +1,6 @@
-import { describe, expect, inject, test } from "vitest";
+import { describe, expect, inject, test, vi } from "vitest";
+
+vi.mock("pg");
 
 const urlBase = inject("urlBase");
 
@@ -16,5 +18,12 @@ describe("GET em um endereço que não existe", () => {
   test("retorna 404", async () => {
     const resposta = await fetch(`${urlBase}/endereco-que-nao-existe`);
     expect(resposta.status).toBe(404);
+  });
+});
+
+describe("Erro proposital", () => {
+  test("tem um expect que nunca é executado", () => {
+    const itens = [];
+    itens.forEach((item) => expect(item).toBeDefined());
   });
 });
